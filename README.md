@@ -157,4 +157,4 @@ MIT — feel free to fork and build on it.
 
 ## Author
 
-Built by **Kundan Nalluru** as part of a learning journey into local AI and cybersecurity.
+Built by Koushik as part of a learning journey into local AI and cybersecurity.
