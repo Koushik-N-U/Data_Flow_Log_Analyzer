@@ -1,0 +1,12 @@
+Apr 28 10:15:23 firewall1 ALERT TCP connection attempt from 192.168.1.45:52344 to 10.0.0.5:22 (SSH) - DENIED
+Apr 28 10:15:25 firewall1 ALERT TCP connection attempt from 192.168.1.45:52345 to 10.0.0.5:22 (SSH) - DENIED
+Apr 28 10:15:27 firewall1 ALERT TCP connection attempt from 192.168.1.45:52346 to 10.0.0.5:22 (SSH) - DENIED
+Apr 28 10:16:02 ids1 WARNING Possible brute force detected from 192.168.1.45 targeting port 22
+Apr 28 10:17:10 webserver1 ERROR Failed login attempt for user 'admin' from 192.168.1.45
+Apr 28 10:18:44 webserver1 ERROR Failed login attempt for user 'root' from 192.168.1.45
+Apr 28 10:19:01 webserver1 INFO Successful login for user 'guest' from 172.16.0.12
+Apr 28 10:20:15 firewall1 ALERT TCP connection attempt from 203.0.113.77:60012 to 10.0.0.8:3389 (RDP) - ALLOWED
+Apr 28 10:20:18 ids1 CRITICAL Suspicious RDP session established from 203.0.113.77 to internal host 10.0.0.8
+Apr 28 10:21:03 system1 WARNING Multiple password reset requests for user 'finance_admin'
+Apr 28 10:22:45 firewall1 ALERT UDP traffic spike from 198.51.100.23 to 10.0.0.10:53 (DNS)
+Apr 28 10:23:10 ids1 WARNING Potential DNS amplification activity detected from 198.51.100.23
